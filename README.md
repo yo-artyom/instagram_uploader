@@ -1,3 +1,5 @@
+
+
 # InstagramUploader
 
 ## Installation
@@ -39,7 +41,7 @@ desc.gsub(/[\'\n]/, '  ').gsub(/[^[:print:]]/) {|x| x.ord}
 
 ## Contributing
 
-Bug reports and pull requests are welcome on GitHub at https://github.com/q3pp/instagram_uploader.
+Bug reports and pull requests are welcome on GitHub at https://github.com/yo-artyom/instagram_uploader.
 
 
 ## License
